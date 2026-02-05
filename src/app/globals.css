@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-content: var(--font-pacifico);
+}
+
+body {
+  background: linear-gradient(135deg, #fceeff 0%, #ffe4e6 50%, #fecdd3 100%);
+  color: #be185d;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
