@@ -104,15 +104,16 @@ export default function Home() {
         >
           {/* Success Image */}
           <img
-            src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW5lenZyZHI5OXM2eW95b3pmMG40cDQ1eXl3Z25lcXJnMVJwYnz4L2c/26BRv0ThflsKCqGLK/giphy.gif"
-            alt="Bear Kisses"
+            src="/couple/photo.jpg"
+            alt="Us together"
             className="w-64 h-64 object-cover rounded-lg shadow-xl"
           />
           <h1 className="text-4xl md:text-6xl font-bold text-pink-600 drop-shadow-sm">
             Yay!!! I knew it! ❤️
           </h1>
           <p className="text-xl text-pink-800 mt-4 max-w-md">
-            I love you so much! Happy Valentine's Day!
+            {/* I love you so much! Happy Valentine's Day! */}
+            Told you the No button wouldn't work 😉 You're mine forever! 💕
           </p>
 
           {/* Message Input Section */}
@@ -175,11 +176,11 @@ export default function Home() {
               onMouseEnter={handleNoInteraction}
               onTouchStart={handleNoInteraction}
               onClick={handleNoInteraction}
-              whileHover={{ scale: 1.1 }} // Animation might conflict with jump, but okay
-              className="px-8 py-4 bg-red-500 hover:bg-red-600 text-white text-2xl font-bold rounded-full shadow-lg transition-all absolute md:static"
+              whileHover={{ scale: 1.1 }}
+              className="px-8 py-4 bg-red-500 hover:bg-red-600 text-white text-2xl font-bold rounded-full shadow-lg transition-all"
               style={
                 noLies === 0
-                  ? {}
+                  ? { position: 'static' }
                   : {
                     position: 'fixed',
                     left: `${position.x}px`,
